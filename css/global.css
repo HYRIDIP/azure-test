@@ -1,0 +1,14 @@
+
+:root {
+	/* color variables */
+	--white: #fff;
+
+	/* responsive margins / paddings */
+	--margin-sm: 16px;
+	--margin-md: 32px;
+}
+
+html {
+	height: 100%;
+	font-size: 16px;
+}
